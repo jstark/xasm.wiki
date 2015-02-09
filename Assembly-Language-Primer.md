@@ -34,5 +34,19 @@ Consider the following snippet in C:
 `else`  
     `// action 2`  
  
+To transform this conditional logic in assembly, the instruction set must support appropriate instructions. For example:
 
+`Cmp X, Y`  
+`JG  LineLabel`  
+
+First, `X` and `Y` are compared. Then, if `X` is greater than `Y`, a jump is made to `LineLabel`. The `Cmp` and `JG` instructions provide the necessary capabilities to simulate conditional logic. A first approach could be the following hypothetical assembly snippet:
+
+`Cmp    X, Y`  
+`JG     XisGreaterThanY`  
+`; Execute if X is not greater than Y`  
+`Jmp    SkipXisGreaterThanY`  
+`XisGreaterThanY:`  
+    `; Execute XisGreaterThanY case`  
+`SkipXisGreaterThanY:`  
+    `; continue program execution`  
 
