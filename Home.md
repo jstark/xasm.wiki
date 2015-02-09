@@ -1,1 +1,1 @@
-Welcome to the xasm wiki!
+Welcome to the XASM wiki!
