@@ -77,3 +77,5 @@ Since X, Y and Z are known at compile time, they can be replaced by numeric valu
  The above code becomes (in a single line): `001102422`
 
 ### The run-time stack
+
+During program execution, the _run-time stack_ (or just the _stack_) is the main data structure that manages the changing of data during function calls. 
