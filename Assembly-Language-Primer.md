@@ -8,7 +8,7 @@ a hypothetical instruction might be:
 
 `Mov Var0, Var1`
 
-which means "move Var1 into Var2". 
+which means "move Var1 into Var0". 
 
 ### Jump instructions
 
