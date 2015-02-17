@@ -58,8 +58,8 @@ TODO
 
 Consider the following code:
 
-`Mov X, Y`
-`Add X, Z`
-`Div Z, 2`
+`Mov X, Y`  
+`Add X, Z`  
+`Div Z, 2`  
 
 Although the above code is human-readable, it is not _CPU readable_. The human-readable assembly is transformed into _machine code_ by the _assembler_. 
