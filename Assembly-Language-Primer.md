@@ -1,4 +1,4 @@
-### A very simple introduction to assembly
+### A very simple introduction to (XASM) assembly
 
 Assembly is more or less a collection of low-level instructions for the CPU (or Virtual Machine) to execute. The set of instructions that are available is known as _instruction set_. For the following C code:
 
@@ -78,10 +78,9 @@ Since X, Y and Z are known at compile time, they can be replaced by numeric valu
 
 ### The run-time stack
 
-During program execution, the _run-time stack_ (or just the _stack_) is the main data structure that manages the changing of data during function calls. Values are pushed onto the stack by the `Push` instruction and popped by the `Pop` instruction:
+During program execution, the _run-time stack_ (or just the _stack_) is the main data structure that manages the changing of data during function calls. Values are pushed onto the stack by the `Push` instruction and popped by the `Pop` instruction.
 
-                          |  256  |
-| "XYZ" |                 | "XYZ" |
-| 65.43 | -- Push 256 --> | 65.43 |
-| 1024  |                 | 1024  |
-  Stack                     Stack
+For function calls, the return address must be also pushed, so that virtual machine knows where to jump when a function finishes execution. There are two op-codes relevant to this, `Call` and `Ret`. 
+
+`Call` is similar to `Jmp` but also pushes the current instruction _plus_ 1 to the stack, as the return address. `Ret`, on the other hand, unconditionally jumps to the address found on the top of the stack. 
+
