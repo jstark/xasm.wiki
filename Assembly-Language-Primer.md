@@ -74,4 +74,6 @@ Since X, Y and Z are known at compile time, they can be replaced by numeric valu
 `1   0, 2`  
 `4   2, 2`  
 
- The above code becomes (in a single line): 001102422
+ The above code becomes (in a single line): `001102422`
+
+### The run-time stack
