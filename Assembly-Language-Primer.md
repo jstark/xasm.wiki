@@ -78,4 +78,10 @@ Since X, Y and Z are known at compile time, they can be replaced by numeric valu
 
 ### The run-time stack
 
-During program execution, the _run-time stack_ (or just the _stack_) is the main data structure that manages the changing of data during function calls. 
+During program execution, the _run-time stack_ (or just the _stack_) is the main data structure that manages the changing of data during function calls. Values are pushed onto the stack by the `Push` instruction and popped by the `Pop` instruction:
+
+                          |  256  |
+| "XYZ" |                 | "XYZ" |
+| 65.43 | -- Push 256 --> | 65.43 |
+| 1024  |                 | 1024  |
+  Stack                     Stack
