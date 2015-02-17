@@ -62,4 +62,16 @@ Consider the following code:
 `Add X, Z`  
 `Div Z, 2`  
 
-Although the above code is human-readable, it is not _CPU readable_. The human-readable assembly is transformed into _machine code_ by the _assembler_. 
+Although the above code is human-readable, it is not _CPU readable_. The human-readable assembly is transformed into _machine code_ by the _assembler_. Let's assume that each instruction gets a unique integer that describes that instruction. Then, the above example could be written:
+
+`0   X, Y`  
+`1   X, Z`  
+`4   Z, 2`  
+
+Since X, Y and Z are known at compile time, they can be replaced by numeric values, e.g X -> 0, Y -> 1 and Z -> 2:
+
+`0   0, 1`  
+`1   0, 2`  
+`4   2, 2`  
+
+ The above code becomes (in a single line): 001102422
